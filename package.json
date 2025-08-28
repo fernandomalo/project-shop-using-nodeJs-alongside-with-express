@@ -1,0 +1,26 @@
+{
+  "name": "project-shop-using-nodejs-alongside-with-express",
+  "version": "1.0.0",
+  "description": "A shop",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fernandomalo/project-shop-using-nodeJs-alongside-with-express.git"
+  },
+  "author": "Fernando",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fernandomalo/project-shop-using-nodeJs-alongside-with-express/issues"
+  },
+  "homepage": "https://github.com/fernandomalo/project-shop-using-nodeJs-alongside-with-express#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
